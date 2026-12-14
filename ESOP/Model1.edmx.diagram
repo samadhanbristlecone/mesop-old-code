@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="0dd41718623d4556a2f48878dbfcbadd" Name="Diagram1" ZoomLevel="74">
+        <EntityTypeShape EntityType="Model.AccountData" Width="1.5" PointX="2.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.AccountingEntryLog" Width="1.5" PointX="3" PointY="13.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.AccountsStatusMaster" Width="1.5" PointX="0.75" PointY="11.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.AccountTypeMaster" Width="1.5" PointX="0.75" PointY="8.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.AlertsLog" Width="1.5" PointX="2.75" PointY="8.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.AnnexureExerciseMapping" Width="1.5" PointX="15.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.AnnexureMaster" Width="1.5" PointX="12.75" PointY="17.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ApprovalStatusMaster" Width="1.5" PointX="17.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.CancellationHistory" Width="1.5" PointX="17.75" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Chat" Width="1.5" PointX="19.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ChequeImage" Width="1.5" PointX="19.75" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ConfirmationStatusMaster" Width="1.5" PointX="0.75" PointY="62.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.CostCenterMaster" Width="1.5" PointX="0.75" PointY="67" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.CountryMaster" Width="1.5" PointX="0.75" PointY="86.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.DematAccountDetail" Width="1.5" PointX="19.75" PointY="14.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.DematAccountMapping" Width="1.5" PointX="12.75" PointY="21.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.DematShareMapping" Width="1.5" PointX="14.75" PointY="21.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.DepartmentMaster" Width="1.5" PointX="0.75" PointY="71.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.DepositoryMaster" Width="1.5" PointX="16.75" PointY="21.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.DIslip" Width="1.5" PointX="19.75" PointY="20.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.DISlipISINMapping" Width="1.5" PointX="20.75" PointY="9.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.DocumentMaster" Width="1.5" PointX="21.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.DPMaster" Width="1.5" PointX="0.75" PointY="76.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeDematAccount" Width="1.5" PointX="21.75" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeExerciseForm" Width="1.5" PointX="21.75" PointY="13.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeMaster" Width="1.5" PointX="3" PointY="76.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeMasterNew" Width="1.5" PointX="9" PointY="76.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeMasterSAP_10Dec" Width="1.5" PointX="6" PointY="78.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeMasterSAP_27Jan" Width="1.5" PointX="12" PointY="78.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeMasterStaging" Width="1.5" PointX="15" PointY="78.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeMasterStagingOld" Width="1.5" PointX="18" PointY="76.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeNominationDetail" Width="1.5" PointX="17" PointY="15" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeTransfer" Width="1.5" PointX="21.75" PointY="20.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeVersion" Width="1.5" PointX="21" PointY="79.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeVestingExercise" Width="1.5" PointX="22.75" PointY="9.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeVestingOptionsMapping" Width="1.5" PointX="21.75" PointY="24.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeVestingOptionsMappingr" Width="1.5" PointX="23.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EntityMaster" Width="1.5" PointX="0.75" PointY="92.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ExercisableHistory" Width="1.5" PointX="23.75" PointY="6.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Exercise" Width="1.5" PointX="23.75" PointY="12.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ExerciseChequePaymentLog" Width="1.5" PointX="12.75" PointY="25.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ExerciseEntry" Width="1.5" PointX="5.25" PointY="12.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ExerciseFormMapping" Width="1.5" PointX="14.75" PointY="25.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ExerciseHistory" Width="1.5" PointX="16.75" PointY="25.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ExerciseOnlinePaymentLog" Width="1.5" PointX="23.75" PointY="25.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.FAQCategory" Width="1.5" PointX="24.75" PointY="9.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.FAQMapping" Width="1.5" PointX="18.75" PointY="26.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.FAQMaster" Width="1.5" PointX="25.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.FinancialInstMaster" Width="1.5" PointX="25.75" PointY="12.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.FinancialYearMaster" Width="1.5" PointX="0.75" PointY="15.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.FinancialYearwiseForfeiture" Width="1.5" PointX="5.25" PointY="17.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.FinancialYearwiseGrantDiscount" Width="1.5" PointX="8.25" PointY="14.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.FMVDetail" Width="1.5" PointX="25.75" PointY="16.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.FormsMaster" Width="1.5" PointX="25.75" PointY="20.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.GLEntry" Width="1.5" PointX="8.25" PointY="24.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.GLEntriesLog" Width="1.5" PointX="10.5" PointY="25.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.GLEntryMapping" Width="1.5" PointX="3" PointY="21" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.GLEntryTypeMaster" Width="1.5" PointX="0.75" PointY="19.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.GLMaster" Width="1.5" PointX="0.75" PointY="25.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.GLStatusMaster" Width="1.5" PointX="6" PointY="22.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.GradeMaster" Width="1.5" PointX="0.75" PointY="100" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.GrantAdditionalMaster" Width="1.5" PointX="25.75" PointY="24.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.GrantDiscountDump" Width="1.5" PointX="0.75" PointY="28.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.GrantMaster" Width="1.5" PointX="26.75" PointY="6.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ImmediateRelative" Width="1.5" PointX="20.75" PointY="28.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ISIN" Width="1.5" PointX="25.75" PointY="28.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.KarvyComparisionReport" Width="1.5" PointX="27.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.KarvyTransaction" Width="1.5" PointX="7.75" PointY="29.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.L_ALERTLOG" Width="1.5" PointX="27.75" PointY="10.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Lapse" Width="1.5" PointX="9.75" PointY="29.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.LapsedEntry" Width="1.5" PointX="5.25" PointY="25.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.LocationMaster" Width="1.5" PointX="0.75" PointY="105.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Login" Width="1.5" PointX="27.75" PointY="15.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.LotMapping" Width="1.5" PointX="14.75" PointY="29.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.LotMaster" Width="1.5" PointX="27.75" PointY="19.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Message" Width="1.5" PointX="27.75" PointY="23.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.MessageReceiver" Width="1.5" PointX="27.75" PointY="28.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.MessageTracker" Width="1.5" PointX="2.75" PointY="30.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.MnMStock" Width="1.5" PointX="4.75" PointY="30.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ModeOfSeperation" Width="1.5" PointX="28.75" PointY="6.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.NonAcknowledgedDocumentsMailer" Width="1.5" PointX="16.75" PointY="30.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Notification" Width="1.5" PointX="22.75" PointY="30.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.NSE" Width="1.5" PointX="29.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.NSEHoliday" Width="1.5" PointX="29.75" PointY="9.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.PaymentGatewayMaster" Width="1.5" PointX="29.75" PointY="12.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.PayrollMaster" Width="1.5" PointX="29.75" PointY="16.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.PreClearance" Width="1.5" PointX="29.75" PointY="28.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ProfileFieldDesc" Width="1.5" PointX="30.75" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.PushNotification" Width="1.5" PointX="11.75" PointY="32.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.QuarterMaster" Width="1.5" PointX="0.75" PointY="22" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.RelationWithEmployeeMaster" Width="1.5" PointX="14.75" PointY="16.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ResidentialStatusMaster" Width="1.5" PointX="0.75" PointY="109.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.RoleMapping" Width="1.5" PointX="24.75" PointY="32.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.RoleMaster" Width="1.5" PointX="0.75" PointY="114.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.RSUGrantMapping" Width="1.5" PointX="26.75" PointY="32.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.SBUMaster" Width="1.5" PointX="0.75" PointY="117.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.SchemeBonusMapping" Width="1.5" PointX="31.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.SchemeLog" Width="1.5" PointX="6.75" PointY="33.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.SchemeMaster" Width="1.5" PointX="6" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.SchemeVestingMapping" Width="1.5" PointX="6" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.secreterial_batchmaster" Width="1.5" PointX="31.75" PointY="9.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.secreterial_preclearance" Width="1.5" PointX="31.75" PointY="13.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.secreterial_preclearance_statusmaster" Width="1.5" PointX="13.75" PointY="33.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.SecreterialCircular" Width="1.5" PointX="31.75" PointY="19.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.SecreterialDocument" Width="1.5" PointX="18.75" PointY="33.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.SignatoryMaster" Width="1.5" PointX="31.75" PointY="24.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.SMSEmailAlert" Width="1.5" PointX="31.75" PointY="28.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.StatusMaster" Width="1.5" PointX="0.75" PointY="122.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.StockData" Width="1.5" PointX="31.75" PointY="32.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.StockDataN" Width="1.5" PointX="32.75" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.StockPrice" Width="1.5" PointX="8.75" PointY="34.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.sysdiagram" Width="1.5" PointX="28.75" PointY="34.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TaxGroup" Width="1.5" PointX="33.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_M_CATEGORY" Width="1.5" PointX="2.75" PointY="35.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_M_DEPARTMENT" Width="1.5" PointX="33.75" PointY="8.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_M_DOCUMENT" Width="1.5" PointX="33.75" PointY="11.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_M_EMPLOYEE" Width="1.5" PointX="10.75" PointY="3" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_M_PILLARS" Width="1.5" PointX="33.75" PointY="14.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_M_PLANT" Width="1.5" PointX="33.75" PointY="17.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_M_ROLE" Width="1.5" PointX="15.75" PointY="35.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Tbl_M_SMSnEmail" Width="1.5" PointX="33.75" PointY="20.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_M_STATUS" Width="1.5" PointX="20.75" PointY="35.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_M_SUBIDEACATEGORY" Width="1.5" PointX="33.75" PointY="24.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_M_TEAM" Width="1.5" PointX="33.75" PointY="27.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Tbl_OTPGenerate" Width="1.5" PointX="33.75" PointY="30.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_T_EmpMappingWithTeam" Width="1.5" PointX="33.75" PointY="33.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_T_ExerciseCancellationEmailId" Width="1.5" PointX="34.75" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_T_IDEA" Width="1.5" PointX="10.75" PointY="10.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_T_IDEA_APPROVAL_DETAILS" Width="1.5" PointX="13" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_T_SmsEmailHistory" Width="1.5" PointX="22.75" PointY="36.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Test_EmployeeExerciseForm3009" Width="1.5" PointX="33.75" PointY="36.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Trade_Process" Width="1.5" PointX="4.75" PointY="37.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TradingWindowMaster" Width="1.5" PointX="35.75" PointY="8.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TrustDematAccountLog" Width="1.5" PointX="15" PointY="10.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TrustDematAccount" Width="1.5" PointX="12.75" PointY="10.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TrustDematBalanceDateMaster" Width="1.5" PointX="15.75" PointY="7" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TrustDematBalance" Width="1.5" PointX="18" PointY="10.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TrustDetail" Width="1.5" PointX="35.75" PointY="12.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TrusteeMaster" Width="1.5" PointX="10.75" PointY="37.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.UserBrowserList" Width="1.5" PointX="12.75" PointY="37.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.UserDeviceList" Width="1.5" PointX="35.75" PointY="20.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.UserMobileList" Width="1.5" PointX="35.75" PointY="25.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.UserMOSMapping" Width="1.5" PointX="0.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.VestwiseForfeiture" Width="1.5" PointX="8.25" PointY="9.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.VestwiseGrantDiscount" Width="1.5" PointX="8.25" PointY="19.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.AnnexureExerciseMappingDeleted" Width="1.5" PointX="35.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.backup_exercisehistory_24Dec" Width="1.5" PointX="35.75" PointY="30.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.CancellationReport" Width="1.5" PointX="28.75" PointY="37.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.DefaultLoginUser" Width="1.5" PointX="35.75" PointY="34.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.DesignatedEmployeeList" Width="1.5" PointX="35.75" PointY="37.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EDDematDetail" Width="1.5" PointX="36.75" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Emp_02012019" Width="1.5" PointX="6.75" PointY="38.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeDump" Width="1.5" PointX="14.75" PointY="38.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeExerciseForm_02102019" Width="1.5" PointX="16.75" PointY="38.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.employeeexerciseform_backup_20Nov" Width="1.5" PointX="18.75" PointY="38.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeExerciseFormDeleted" Width="1.5" PointX="24.75" PointY="38.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeMaster_09_NOV" Width="1.5" PointX="37.75" PointY="8.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeMaster_OLD_04_OCT_2019" Width="1.5" PointX="20.75" PointY="39.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeMasterStaging_All_Comp" Width="1.5" PointX="37.75" PointY="26.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.EmployeeVestingExerciseDeleted" Width="1.5" PointX="37.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ESOP_Active_Tokens_Oct_MIS" Width="1.5" PointX="38.75" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ESOP_Shared_Active_Tokens" Width="1.5" PointX="39.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ExerciseChequePaymentLogDeleted" Width="1.5" PointX="39.75" PointY="8.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.exercisehistory_backup_20Nov" Width="1.5" PointX="6.75" PointY="41.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.exercisehistory_backup_26Nov19" Width="1.5" PointX="8.75" PointY="41.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ExerciseHistoryDeleted" Width="1.5" PointX="39.75" PointY="19.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ExerciseReport" Width="1.5" PointX="39.75" PointY="23.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ExerciseReport_1" Width="1.5" PointX="39.75" PointY="29.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.FAQMapping_12032020" Width="1.5" PointX="30.75" PointY="41.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.FAQMaster_12032020" Width="1.5" PointX="39.75" PointY="36.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.FMVStatic" Width="1.5" PointX="39.75" PointY="40.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.GradeOfEmployee" Width="1.5" PointX="0.75" PointY="42.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.GrantConsolidatedReport" Width="1.5" PointX="10.75" PointY="42.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.GrantConsolidatedReport1" Width="1.5" PointX="12.75" PointY="42.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.GrantSummaryReport1" Width="1.5" PointX="41.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.LapseReport" Width="1.5" PointX="2.75" PointY="43.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.LapseReport1" Width="1.5" PointX="41.75" PointY="7.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.LotMappingDeleted" Width="1.5" PointX="41.75" PointY="17.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Nationality" Width="1.5" PointX="41.75" PointY="21.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.NewNonMahindraEmployee" Width="1.5" PointX="41.75" PointY="25.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Nomination_Backup" Width="1.5" PointX="26.75" PointY="43.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.nsdl199" Width="1.5" PointX="41.75" PointY="29.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ReportUIMapping" Width="1.5" PointX="41.75" PointY="35.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.schememaster_backup_26Nov2019" Width="1.5" PointX="41.75" PointY="41.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.SchemeMasterDummy" Width="1.5" PointX="43.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.secreterial_batchno" Width="1.5" PointX="43.75" PointY="6.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.secreterial_statusmaster" Width="1.5" PointX="4.75" PointY="45.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_T_CancelRequestDate" Width="1.5" PointX="43.75" PointY="8.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.VestingDetailsReport" Width="1.5" PointX="6.75" PointY="45.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.VestingDetailsReportsAll" Width="1.5" PointX="43.75" PointY="11.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.VestwiseGrant" Width="1.5" PointX="43.75" PointY="14.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.VestwiseReport" Width="1.5" PointX="14.75" PointY="45.625" IsExpanded="true" />
+        <AssociationConnector Association="Model.FK_AccountingEntryLog_AccountsStatusMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_AccountingEntryLog_FinancialYearMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_AccountingEntryLog_GLEntryTypeMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_AccountingEntryLog_QuarterMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_ExerciseEntries_AccountingEntryLog" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_FinancialYearwiseForfeiture_AccountingEntryLog" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_FinancialYearwiseGrantDiscount_AccountingEntryLog" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_LapsedEntries_AccountingEntryLog" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_VestwiseForfeiture_AccountingEntryLog" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_VestwiseGrantDiscount_AccountingEntryLog" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_TrustDematAccountLog_AnnexureMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_ConfirmationStatusMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_ConfirmationStatusMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_10Dec_ConfirmationStatusMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_27Jan_ConfirmationStatusMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_ConfirmationStatusMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_ConfirmationStatusMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeVersion_ConfirmationStatusMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeVersion_EmployeeMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_CostCenterMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_CostCenterMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_10Dec_CostCenterMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_27Jan_CostCenterMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_CostCenterMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_CostCenterMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_CountryMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_CountryMaster1" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_CountryMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_CountryMaster1" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_10Dec_CountryMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_27Jan_CountryMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_CountryMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_CountryMaster1" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_CountryMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeVersion_CountryMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_DepartmentMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_DepartmentMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_10Dec_DepartmentMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_27Jan_DepartmentMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_DepartmentMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_DepartmentMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeVersion_DepartmentMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_DepositoryMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_DepositoryMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_10Dec_DepositoryMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_27Jan_DepositoryMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_DepositoryMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_DepositoryMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeVersion_DepositoryMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK__EmployeeM__LastU__01892CED" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster1" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster2" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster3" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster4" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster5" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster6" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster7" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster8" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EntityMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_GradeMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_LocationMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_ResidentialStatusMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_SBUMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_StatusMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_EmployeeMasterNew" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_EmployeeMasterNew1" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_EmployeeMasterNew2" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_EmployeeMasterNew3" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_EmployeeMasterNew4" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_EmployeeMasterNew5" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_EmployeeMasterNew6" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_EmployeeMasterNew7" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_EmployeeMasterNew8" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_EntityMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_GradeMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_LocationMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_ResidentialStatusMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_SBUMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterNew_StatusMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_10Dec_EmployeeMasterSAP_10Dec123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_10Dec_EntityMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_10Dec_GradeMaster1" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_10Dec_LocationMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_10Dec_ResidentialStatusMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_10Dec_SBUMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_10Dec_StatusMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_27Jan_EmployeeMasterSAP_27Jan123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_27Jan_EntityMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_27Jan_GradeMaster1" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_27Jan_LocationMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_27Jan_ResidentialStatusMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_27Jan_SBUMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterSAP_27Jan_StatusMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_EmployeeMasterStaging123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_EntityMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_GradeMaster1" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_LocationMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_ResidentialStatusMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_SBUMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_StatusMaster123" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_EmployeeMasterStaging" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_EmployeeMasterStaging1" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_EmployeeMasterStaging2" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_EmployeeMasterStaging3" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_EmployeeMasterStaging4" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_EmployeeMasterStaging5" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_EmployeeMasterStaging6" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_EmployeeMasterStaging7" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_EmployeeMasterStaging8" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_EntityMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_GradeMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_LocationMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_ResidentialStatusMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_SBUMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMasterStaging_StatusMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeNominationDetails_RelationWithEmployeeMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeVersion_EntityMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeVersion_GradeMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeVersion_LocationMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeVersion_ResidentialStatusMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeVersion_SBUMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeVersion_StatusMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_FinancialYearwiseForfeiture_FinancialYearMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_FinancialYearwiseGrantDiscount_FinancialYearMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_FinancialYearwiseForfeiture_SchemeVestingMapping" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_FinancialYearwiseGrantDiscount_SchemeVestingMapping" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_GLEntries_GLEntryMapping" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_GLEntries_GLStatusMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_GLEntriesLog_GLEntries" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_GLEntriesLog_GLStatusMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_GLEntryMapping_GLEntryTypeMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_GLEntryMapping_GLMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_VestwiseForfeiture_SchemeMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_VestwiseGrantDiscount_SchemeVestingMapping" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_TBL_M_EMPLOYEE_TBL_M_EMPLOYEE" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_TBL_T_IDEA_APPROVAL_DETAILS_TBL_M_EMPLOYEE" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_TBL_T_IDEA_APPROVAL_DETAILS_TBL_T_IDEA" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_TrustDematAccountLog_TrustDematAccounts" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_TrustDematBalances_TrustDematAccounts" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_TrustDematBalances_TrustDematBalanceDateMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_UserMOSMapping_UserMOSMapping" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

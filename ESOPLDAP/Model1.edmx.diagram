@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="641831649486457cb0e772251f1af768" Name="Diagram1" ZoomLevel="27">
+        <EntityTypeShape EntityType="Model.EmployeeMaster" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster1" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster2" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster3" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster4" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster5" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster6" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster7" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_EmployeeMaster_EmployeeMaster8" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

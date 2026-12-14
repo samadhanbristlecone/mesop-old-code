@@ -1,0 +1,12 @@
+<svg id="error" xmlns="http://www.w3.org/2000/svg" width="41.389" height="41.389" viewBox="0 0 41.389 41.389">
+  <g id="Group_74" data-name="Group 74" transform="translate(0 0)">
+    <g id="Group_73" data-name="Group 73">
+      <path id="Path_46" data-name="Path 46" d="M20.694,0A20.694,20.694,0,1,0,41.389,20.694,20.683,20.683,0,0,0,20.694,0Zm0,38.155A17.461,17.461,0,1,1,38.155,20.694,17.451,17.451,0,0,1,20.694,38.155Z" transform="translate(0 0)" fill="#e74c3c"/>
+    </g>
+  </g>
+  <g id="Group_76" data-name="Group 76" transform="translate(13.141 13.141)">
+    <g id="Group_75" data-name="Group 75">
+      <path id="Path_47" data-name="Path 47" d="M177.189,174.9,172.4,170.11l4.794-4.794a1.617,1.617,0,1,0-2.286-2.286l-4.794,4.794-4.794-4.794a1.617,1.617,0,1,0-2.286,2.286l4.794,4.794-4.794,4.794a1.617,1.617,0,1,0,2.286,2.286l4.794-4.794,4.794,4.794a1.617,1.617,0,1,0,2.286-2.286Z" transform="translate(-162.555 -162.556)" fill="#e74c3c"/>
+    </g>
+  </g>
+</svg>
