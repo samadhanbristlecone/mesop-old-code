@@ -7,6 +7,14 @@ using System.Linq;
 
 namespace PaymentPendingNotification
 {
+    internal static partial class WhatsAppRepository
+    {
+        private static Entities CreateContext()
+        {
+            return new Entities();
+        }
+    }
+
     internal static class PaymentPendingWhatsApp
     {
         public static void Send(PayUPendingExerciseDetails item)

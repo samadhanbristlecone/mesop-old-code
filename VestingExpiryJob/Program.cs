@@ -100,7 +100,7 @@ namespace VestingExpiryJob
                             failed++;
                         }
 
-
+                        VestingExpiryWhatsApp.Send(d, "expiry_job");
                     }
                 }
             }
@@ -162,6 +162,7 @@ namespace VestingExpiryJob
                             Console.WriteLine("SMS sending to '" + d.PhoneNo + "' failed.");
                             failed++;
                         }
+                        VestingExpiryWhatsApp.Send(d, "vesting_job");
                     }
                 }
             }
