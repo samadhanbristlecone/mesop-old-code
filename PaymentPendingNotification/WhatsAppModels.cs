@@ -16,6 +16,7 @@ namespace PaymentPendingNotification
     internal class WhatsAppTemplate
     {
         public string TemplateName { get; set; }
+        public string ApprovedTemplateName { get; set; }
         public string LanguageCode { get; set; }
         public string PlaceholderOrder { get; set; }
     }

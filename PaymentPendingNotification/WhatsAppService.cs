@@ -41,21 +41,26 @@ namespace PaymentPendingNotification
         private static void PrepareAndSend(long id, WhatsAppMessage message, WhatsAppResult result, ref bool sending)
         {
             if (!string.IsNullOrEmpty(message.ValidationError)) throw new InvalidOperationException(message.ValidationError);
-            var template = WhatsAppRepository.GetTemplate(message.TemplateName);
-            if (template == null) throw new InvalidOperationException("WhatsApp template is missing or inactive.");
             var url = GetApiUrl();
             var apiKey = GetSetting("WhatsAppApiKey");
-            result.RequestBody = BuildRequest(message, template);
+            result.RequestBody = GetRequestBody(message);
             WhatsAppRepository.SaveRequest(id, result.RequestBody);
             sending = true;
             Post(url, apiKey, result);
         }
 
+        private static string GetRequestBody(WhatsAppMessage message)
+        {
+            var template = WhatsAppRepository.GetTemplate(message.TemplateName);
+            if (template == null) throw new InvalidOperationException("WhatsApp template is missing or inactive.");
+            return BuildRequest(message, template);
+        }
+
         private static string BuildRequest(WhatsAppMessage message, WhatsAppTemplate template)
         {
-            if (string.IsNullOrEmpty(template.TemplateName) || !Regex.IsMatch(template.TemplateName, @"\A[a-z0-9_]+\z"))
+            if (string.IsNullOrEmpty(template.ApprovedTemplateName) || !Regex.IsMatch(template.ApprovedTemplateName, @"\A[a-z0-9_]+\z"))
                 throw new InvalidOperationException("Configure an approved lowercase Infobip template name for " + message.TemplateName + ".");
-            var content = new { templateName = template.TemplateName, language = template.LanguageCode,
+            var content = new { templateName = template.ApprovedTemplateName, language = template.LanguageCode,
                 templateData = new { body = new { placeholders = GetPlaceholders(template, message.Values) } } };
             var item = new { from = NormalizePhone(GetSetting("WhatsAppSender")), to = NormalizePhone(message.PhoneNo), content };
             return JsonConvert.SerializeObject(new { messages = new[] { item } });
@@ -76,7 +81,7 @@ namespace PaymentPendingNotification
             return value;
         }
 
-        private static string NormalizePhone(string phone)
+        internal static string NormalizePhone(string phone)
         {
             if (string.IsNullOrWhiteSpace(phone) || !Regex.IsMatch(phone.Trim(), @"^\+?[0-9 ()-]+$"))
                 throw new ArgumentException("Invalid Indian mobile number format.");

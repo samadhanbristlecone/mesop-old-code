@@ -19,7 +19,7 @@ namespace PaymentPendingNotification
         public static WhatsAppTemplate GetTemplate(string name)
         {
             using (var db = CreateContext())
-                return db.Database.SqlQuery<WhatsAppTemplate>("SELECT TemplateName, LanguageCode, PlaceholderOrder FROM dbo.WhatsAppTemplate " +
+                return db.Database.SqlQuery<WhatsAppTemplate>("SELECT TemplateName, ApprovedTemplateName, LanguageCode, PlaceholderOrder FROM dbo.WhatsAppTemplate " +
                     "WHERE TemplateName = @TemplateName AND IsActive = 1", Text("@TemplateName", name)).SingleOrDefault();
         }
 

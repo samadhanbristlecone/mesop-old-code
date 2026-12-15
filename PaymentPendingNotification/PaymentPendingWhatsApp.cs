@@ -65,10 +65,10 @@ namespace PaymentPendingNotification
 
         private static string GetTemplateName(PayUPendingExerciseDetails item)
         {
-            if (item.LapseExists == true) return "payment_pending_lapse";
-            if (item.ReminderDays == 15) return "payment_pending_in_15";
-            if (item.ReminderDays == 21) return "payment_pending_in_21";
-            if (item.ReminderDays == 28) return "payment_pending_in_28";
+            if (item.LapseExists == true) return "PaymentPendingLapse";
+            if (item.ReminderDays == 15) return "PaymentPendingin15";
+            if (item.ReminderDays == 21) return "PaymentPendingin21";
+            if (item.ReminderDays == 28) return "PaymentPendingin28";
             return null;
         }
 

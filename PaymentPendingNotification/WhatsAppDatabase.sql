@@ -1,4 +1,5 @@
 -- Run in the target database after reviewing permissions and existing objects.
+-- Existing installations require the ApprovedTemplateName column and key migration first.
 -- Template names and placeholder orders MUST be checked against the approved
 -- Infobip templates before setting IsActive to 1.
 IF OBJECT_ID(N'dbo.WhatsAppTemplate', N'U') IS NULL
@@ -6,6 +7,7 @@ BEGIN
 	CREATE TABLE dbo.WhatsAppTemplate
 	(
 		TemplateName nvarchar(200) NOT NULL CONSTRAINT PK_WhatsAppTemplate PRIMARY KEY,
+		ApprovedTemplateName nvarchar(200) NULL,
 		LanguageCode nvarchar(20) NOT NULL,
 		PlaceholderOrder nvarchar(1000) NULL,
 		ApprovedTemplateText nvarchar(max) NULL,
@@ -59,14 +61,14 @@ Once the options are lapsed, they cannot be exercised anymore.
 Regards,
 M-ESOP Team';
 
-INSERT dbo.WhatsAppTemplate (TemplateName, LanguageCode, PlaceholderOrder, ApprovedTemplateText, IsActive)
-SELECT NewTemplate.TemplateName, N'en_GB', NewTemplate.PlaceholderOrder, NewTemplate.TemplateText, 0
+INSERT dbo.WhatsAppTemplate (TemplateName, ApprovedTemplateName, LanguageCode, PlaceholderOrder, ApprovedTemplateText, IsActive)
+SELECT NewTemplate.TemplateName, NewTemplate.ApprovedTemplateName, N'en_GB', NewTemplate.PlaceholderOrder, NewTemplate.TemplateText, 0
 FROM (VALUES
-	(N'payment_pending_in_15', N'EmployeeName,ExerciseOptions,ExerciseNumber,ExerciseDate', @ReminderText),
-	(N'payment_pending_in_21', N'EmployeeName,ExerciseOptions,ExerciseNumber,ExerciseDate', @ReminderText),
-	(N'payment_pending_in_28', N'EmployeeName,ExerciseOptions,ExerciseNumber,ExerciseDate', @ReminderText),
-	(N'payment_pending_lapse', N'EmployeeName,ExerciseNumber,ExerciseDate', @LapseText)
-) AS NewTemplate (TemplateName, PlaceholderOrder, TemplateText)
+	(N'PaymentPendingin15', N'payment_pending_in_15', N'EmployeeName,ExerciseOptions,ExerciseNumber,ExerciseDate', @ReminderText),
+	(N'PaymentPendingin21', N'payment_pending_in_21', N'EmployeeName,ExerciseOptions,ExerciseNumber,ExerciseDate', @ReminderText),
+	(N'PaymentPendingin28', N'payment_pending_in_28', N'EmployeeName,ExerciseOptions,ExerciseNumber,ExerciseDate', @ReminderText),
+	(N'PaymentPendingLapse', N'payment_pending_lapse', N'EmployeeName,ExerciseNumber,ExerciseDate', @LapseText)
+) AS NewTemplate (TemplateName, ApprovedTemplateName, PlaceholderOrder, TemplateText)
 WHERE NOT EXISTS (SELECT 1 FROM dbo.WhatsAppTemplate Existing WHERE Existing.TemplateName = NewTemplate.TemplateName);
 GO
 
