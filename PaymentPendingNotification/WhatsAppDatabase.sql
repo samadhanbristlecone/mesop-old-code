@@ -41,15 +41,7 @@ BEGIN
 END;
 GO
 
--- The text is for internal reference only; Infobip sends its own approved template.
-DECLARE @ReminderText nvarchar(max) = N'Dear _EmployeeName_,
-
-You have exercised _ExerciseOptions_ options (Exercise id _ExerciseNumber_) on _ExerciseDate_. The payment towards this exercise is pending.
-
-Please make the payment within the next 14 days and complete the payment process in the M-ESOP portal to avoid reversal of these options.
-
-Regards,
-M-ESOP Team';
+-- The lapse text is for internal reference only; Infobip sends its own approved template.
 DECLARE @LapseText nvarchar(max) = N'Dear _EmployeeName_,
 
 We have noticed for the exercise id _ExerciseNumber_ dated _ExerciseDate_, the payment has not been made. Request you to make the payment today in order to consider your application for transfer of shares.
@@ -62,13 +54,13 @@ Regards,
 M-ESOP Team';
 
 INSERT dbo.WhatsAppTemplate (TemplateName, ApprovedTemplateName, LanguageCode, PlaceholderOrder, ApprovedTemplateText, IsActive)
-SELECT NewTemplate.TemplateName, NewTemplate.ApprovedTemplateName, N'en_GB', NewTemplate.PlaceholderOrder, NewTemplate.TemplateText, 0
+SELECT NewTemplate.TemplateName, NewTemplate.ApprovedTemplateName, NewTemplate.LanguageCode, NewTemplate.PlaceholderOrder, NewTemplate.TemplateText, 0
 FROM (VALUES
-	(N'PaymentPendingin15', N'payment_pending_in_15', N'EmployeeName,ExerciseOptions,ExerciseNumber,ExerciseDate', @ReminderText),
-	(N'PaymentPendingin21', N'payment_pending_in_21', N'EmployeeName,ExerciseOptions,ExerciseNumber,ExerciseDate', @ReminderText),
-	(N'PaymentPendingin28', N'payment_pending_in_28', N'EmployeeName,ExerciseOptions,ExerciseNumber,ExerciseDate', @ReminderText),
-	(N'PaymentPendingLapse', N'payment_pending_lapse', N'EmployeeName,ExerciseNumber,ExerciseDate', @LapseText)
-) AS NewTemplate (TemplateName, ApprovedTemplateName, PlaceholderOrder, TemplateText)
+	(N'PaymentPendingin15', N'mesop_exercise_payment_reminder_14days', N'en', N'EmployeeName,ExerciseOptions,ExerciseNumber,ExerciseDateVendor', CAST(NULL AS nvarchar(max))),
+	(N'PaymentPendingin21', N'mesop_exercise_payment_reminder_7days', N'en', N'EmployeeName,ExerciseOptions,ExerciseNumber,ExerciseDateVendor', CAST(NULL AS nvarchar(max))),
+	(N'PaymentPendingin28', N'mesop_exercise_payment_pending', N'en', N'EmployeeName,ExerciseNumber,ExerciseDateVendor', CAST(NULL AS nvarchar(max))),
+	(N'PaymentPendingLapse', N'mesop_exercise_payment_pending_lapse', N'en', N'EmployeeName,ExerciseNumber,ExerciseDateVendor', @LapseText)
+) AS NewTemplate (TemplateName, ApprovedTemplateName, LanguageCode, PlaceholderOrder, TemplateText)
 WHERE NOT EXISTS (SELECT 1 FROM dbo.WhatsAppTemplate Existing WHERE Existing.TemplateName = NewTemplate.TemplateName);
 GO
 

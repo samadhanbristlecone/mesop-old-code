@@ -58,7 +58,7 @@ namespace VestingExpiryJob
 
         private static string FormatDate(DateTime date)
         {
-            return date.ToString("dd-MMM-yyyy");
+            return date.ToString("dd MMMM yyyy", CultureInfo.GetCultureInfo("en-GB"));
         }
     }
 }

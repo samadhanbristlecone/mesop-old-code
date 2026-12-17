@@ -78,7 +78,8 @@ namespace PaymentPendingNotification
             {
                 { "EmployeeName", item.EmployeeName }, { "ExerciseNumber", item.ExerciseNumber },
                 { "ExerciseOptions", item.ExerciseOptions.HasValue ? item.ExerciseOptions.Value.ToString(CultureInfo.InvariantCulture) : null },
-                { "ExerciseDate", item.ExerciseDate.HasValue ? item.ExerciseDate.Value.ToString("dd/MM/yyyy", CultureInfo.InvariantCulture) : null }
+                { "ExerciseDate", item.ExerciseDate.HasValue ? item.ExerciseDate.Value.ToString("dd/MM/yyyy", CultureInfo.InvariantCulture) : null },
+                { "ExerciseDateVendor", item.ExerciseDate.HasValue ? item.ExerciseDate.Value.ToString("dd MMMM yyyy", CultureInfo.GetCultureInfo("en-GB")) : null }
             };
         }
     }
